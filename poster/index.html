@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pitstop Strategy Optimization & Pit Stop Prediction System</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@400;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="header-decoration"></div>
+        <div class="header-content">
+            <div class="logo-area">
+                <div class="f1-logo-text">F1 <span class="highlight">STRATEGY</span></div>
+            </div>
+            <div class="title-area">
+                <h1>Pitstop Strategy Optimization</h1>
+                <h2>& Pit Stop Prediction System</h2>
+            </div>
+            <div class="author-area">
+                <p class="author">Rizky An</p>
+                <p class="affiliation">Advanced Machine Learning & Strategy Optimization</p>
+            </div>
+        </div>
+    </header>
+
+    <div class="telemetry-strip">
+        <div class="metric-box">
+            <span class="metric-label">Inference Latency</span>
+            <span class="metric-value">&lt;100ms</span>
+        </div>
+        <div class="metric-box">
+            <span class="metric-label">Dataset</span>
+            <span class="metric-value">2014-2024</span>
+        </div>
+        <div class="metric-box">
+            <span class="metric-label">Algorithm</span>
+            <span class="metric-value">XGBoost</span>
+        </div>
+        <div class="metric-box">
+            <span class="metric-label">Validation</span>
+            <span class="metric-value">GroupKFold</span>
+        </div>
+    </div>
+
+    <main class="grid-container">
+        <!-- COLUMN 1: CONTEXT & METHOD -->
+        <div class="column">
+            <section class="card">
+                <div class="card-header">
+                    <i class="fa-solid fa-flag-checkered icon"></i>
+                    <h3>01. Abstract & Problem</h3>
+                </div>
+                <div class="card-body">
+                    <p>
+                        <strong>Formula 1 strategy</strong> is a high-pressure domain where race engineers must
+                        synthesize gigabytes of telemetry in seconds.
+                        Cognitive overload leads to errors. This project introduces a <strong>"Rational Core"</strong>
+                        system that predicts optimal pit windows.
+                    </p>
+                    <ul class="feature-list">
+                        <li><i class="fa-solid fa-triangle-exclamation"></i> <strong>Problem:</strong> Human fatigue &
+                            complex tire degradation.</li>
+                        <li><i class="fa-solid fa-robot"></i> <strong>Solution:</strong> Real-time "BOX BOX" engine
+                            backed by XAI.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="card">
+                <div class="card-header">
+                    <i class="fa-solid fa-layer-group icon"></i>
+                    <h3>02. Methodology</h3>
+                </div>
+                <div class="card-body">
+                    <p>
+                        A data-centric pipeline trained on <strong>Hybrid Era (2014-2024)</strong> telemetry.
+                    </p>
+                    <dl class="tech-list">
+                        <dt>Confident Learning</dt>
+                        <dd>Automated "Panic Call" filtering using Cleanlab.</dd>
+                        <dt>SMOTE</dt>
+                        <dd>Synthetic oversampling for rare "Pit Stop" events.</dd>
+                        <dt>GroupKFold</dt>
+                        <dd>Leakage-safe validation by Race ID.</dd>
+                    </dl>
+
+                    <h4 class="subsection-title">Feature Superiority</h4>
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Feature Domain</th>
+                                <th>Baseline</th>
+                                <th>Ours</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Basic Telemetry</td>
+                                <td><i class="fa-solid fa-check check-yes"></i></td>
+                                <td><i class="fa-solid fa-check check-yes"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Weather (Rain, Temp)</td>
+                                <td><i class="fa-solid fa-xmark check-no"></i></td>
+                                <td><i class="fa-solid fa-check check-yes"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Traffic (Gap, DRS)</td>
+                                <td><i class="fa-solid fa-xmark check-no"></i></td>
+                                <td><i class="fa-solid fa-check check-yes"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Pit Window Logic</td>
+                                <td><i class="fa-solid fa-xmark check-no"></i></td>
+                                <td><i class="fa-solid fa-check check-yes"></i></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div class="img-container">
+                        <img src="images/model_pipeline.png" alt="Model Pipeline">
+                        <p class="caption">Figure 1: End-to-End ML Pipeline</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- COLUMN 2: CENTERPIECE & ARCHITECTURE -->
+        <div class="column">
+            <section class="card hero-card">
+                <div class="card-header">
+                    <i class="fa-solid fa-desktop icon"></i>
+                    <h3>03. Real-Time Pitwall Dashboard</h3>
+                </div>
+                <div class="card-body">
+                    <div class="img-container hero-img">
+                        <img src="images/pitwall_figA_overview.png" alt="Dashboard Interface">
+                    </div>
+                    <p class="hero-caption">
+                        Figure 2: The "Pitwall" interface designed for high-contrast visibility and reduced cognitive
+                        load in dark environments.
+                    </p>
+                </div>
+            </section>
+
+            <section class="card">
+                <div class="card-header">
+                    <i class="fa-solid fa-server icon"></i>
+                    <h3>04. System Architecture</h3>
+                </div>
+                <div class="card-body">
+                    <div class="architecture-flow">
+                        <span class="tech-badge python">FastAPI (Inference)</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                        <span class="tech-badge react">Next.js (UI)</span>
+                    </div>
+                    <div class="img-container">
+                        <img src="images/system_architecture.png" alt="System Architecture">
+                        <p class="caption">Figure 3: Decoupled Microservices Architecture</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- COLUMN 3: RESULTS & XAI -->
+        <div class="column">
+            <section class="card">
+                <div class="card-header">
+                    <i class="fa-solid fa-chart-line icon"></i>
+                    <h3>05. Performance Results</h3>
+                </div>
+                <div class="card-body">
+                    <p>The model significantly outperforms baseline heuristics in identifying critical pit windows.</p>
+                    <div class="dual-img">
+                        <div class="img-sub">
+                            <img src="images/confusion_matrix_stage4.png" alt="Confusion Matrix">
+                            <p class="caption">Fig 4: High Precision Matrix</p>
+                        </div>
+                        <div class="img-sub">
+                            <img src="images/f1_mean_std_stages.png" alt="F1 Score">
+                            <p class="caption">Fig 5: F1 Score Growth</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card">
+                <div class="card-header">
+                    <i class="fa-solid fa-magnifying-glass-chart icon"></i>
+                    <h3>06. Explainable AI (XAI)</h3>
+                </div>
+                <div class="card-body">
+                    <p>
+                        <strong>Trust is mandatory.</strong> SHAP values decompose every "BOX" call to show exactly
+                        <em>why</em> the model made the decision.
+                    </p>
+                    <div class="img-container">
+                        <img src="images/shap_premium_defense.png" alt="SHAP Values">
+                        <p class="caption">Figure 6: SHAP Force Plot explaining a specific decision.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card impact-card">
+                <div class="card-header">
+                    <i class="fa-solid fa-bullseye icon"></i>
+                    <h3>07. Critical Impact</h3>
+                </div>
+                <div class="card-body">
+                    <p>
+                        Acts as a <strong>Consistency Stabilizer</strong>, protecting teams from emotional or
+                        fatigue-induced strategic errors.
+                    </p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <i class="fa-solid fa-code"></i> Built with <strong>XGBoost</strong>, <strong>FastAPI</strong>, &
+            <strong>Next.js</strong>
+        </div>
+    </footer>
+</body>
+
+</html>
